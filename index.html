@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyển đổi múi giờ với Lịch sử</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <canvas id="starfield"></canvas>
+
+    <h1>Chuyển đổi múi giờ</h1>
+
+    <div class="container">
+        <div class="input-section">
+            <h2 class="section-title">Chuyển đổi múi giờ</h2>
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="tagInput">Tag (mô tả):</label>
+                    <input type="text" id="tagInput" placeholder="VD: Giờ nhập kho, Cuộc họp với đối tác...">
+                </div>
+
+                <div class="input-group">
+                    <label for="timeInput">Nhập chuỗi thời gian:</label>
+                    <input type="text" id="timeInput" placeholder="VD: 2025-09-26T15:52:56.921+00:00">
+                    <div class="example">Định dạng: YYYY-MM-DDTHH:mm:ss.sss±HH:mm</div>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="timezoneSelect">Chọn múi giờ đích:</label>
+                <select id="timezoneSelect">
+                </select>
+            </div>
+
+            <button id="convertBtn" class="btn-success">Chuyển đổi</button>
+            <button id="clearHistoryBtn" class="btn-danger">Xóa toàn bộ lịch sử</button>
+
+
+            <div id="result" class="result">
+                <h3>Kết quả:</h3>
+                <div id="convertedTime" class="time-display"></div>
+                <div id="timezoneInfo"></div>
+            </div>
+        </div>
+
+
+        <div class="history-section">
+            <h2 class="section-title">Lịch sử chuyển đổi</h2>
+
+            <div class="history-content">
+                <div class="history-list-container">
+                    <div id="historyList">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/handle-converter.js"></script>
+    <script src="js/background.js"></script>
+</body>
+
+</html>
